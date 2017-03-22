@@ -1,4 +1,5 @@
 Welcome to the UofWCTicTacToe wiki!
+
 Job Allocation:
 
 GUI Team (Joseph, Orion)
